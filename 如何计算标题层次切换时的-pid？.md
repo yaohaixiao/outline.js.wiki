@@ -185,4 +185,6 @@ const _getChapterParentIdByDiffer = (chapters, differ, index) => {
 export default _getChapterParentIdByDiffer
 ```
 
-OK，到此为止，我们获取到的 chapters 的章节数据已经能够支撑我们绘制出文章段落层次的导航了。不过为了更进一步优化导航体验，outline.js 还计算除了每个段落章节的 code，例如：3.1 和 4.1.1。接下来就要介绍如何获取章节 code 的算法了。
+OK，到此为止，我们获取到的 chapters 的章节数据已经能够支撑我们绘制出文章段落层次的导航了。不过为了更进一步优化导航体验，outline.js 还计算除了每个段落章节的 code，例如：3.1 和 4.1.1。
+
+接下来就要介绍如何获取章节 code 的算法了。
