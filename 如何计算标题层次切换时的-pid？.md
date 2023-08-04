@@ -119,9 +119,11 @@ pid = previous.pid
 
 ## _getChapterParentIdByDiffer() 实现
 
-outline.js 3.0 早期版本的 _getChapterParentIdByDiffer() 方法就是这个算法逻辑的直接翻译：
+outline.js 实现计算跨层标题 pid 的方法是：_getChapterParentIdByDiffer() 。
 
 ### 优化前的实现
+
+outline.js 3.0 早期版本的 _getChapterParentIdByDiffer() 方法就是这个算法逻辑的直接翻译：
 
 ```js
 const _getChapterParentIdByDiffer = (chapters, differ, index) => {
