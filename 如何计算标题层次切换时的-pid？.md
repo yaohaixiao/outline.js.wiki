@@ -80,10 +80,11 @@ pid 目前没有计算出来，但是根据我们认为分析，它的 pid 应�
   tagName: 'h2'
 }
 ]
+```
 
 不过这个是我们人工识别的，我们需要总结出识别（outline.js 中）的算法：
 
-```js
+```
 diff = 前一个标题 headingLevel - 当前标题 headingLevel
 index = 当前标题 id
 
